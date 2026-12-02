@@ -6,6 +6,10 @@ A free, responsive static academic profile hosted with GitHub Pages.
 
 Visit [nafisehsly.github.io](https://nafisehsly.github.io/).
 
+## Reproducible research demo
+
+A MATLAB benchmark with synthetic multi-view data and transparent baseline clustering methods is available in the [multi-view clustering demo](demos/multiview-clustering-benchmark/README.md).
+
 ## Preview locally
 
 Open `index.html` in a browser. The site uses plain HTML, CSS, and a small inline script; it requires no build tools or paid services.
